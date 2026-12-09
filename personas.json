@@ -214,5 +214,50 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "jiwoo",
+    "platform": "android",
+    "profile": "회사원(마케터), 29세 여성. 이직과 연애가 고민이라 사주 앱을 가끔 깐다. 앱 글은 대충 읽고, 꺼비도사 말투가 어색하면 바로 지운다. 지어낸 생일: 1997년 3월 14일 양력, 오전 9시 30분, 여성.",
+    "goal": "첫 실행부터 사주 넣기, AI 허락, 꺼비도사에게 이직 고민 하나를 묻고 답에 이어서 한 번 더 묻기. 답을 저장하거나 나누는 버튼이 있으면 눌러 보기(밖으로 보내기 직전에서 멈춤).",
+    "locale": "ko-KR",
+    "geo": [37.4979, 127.0276],
+    "device": {"name": "Pixel 7, Android 15", "profile": "pixel_7", "android_api": 35, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "seojin",
+    "platform": "android",
+    "profile": "대학생, 23세 남성. 글은 안 읽고 첫 번째 버튼부터 빨리 누른다. 다크 모드만 쓰고, 지하철에서 써서 망이 자주 끊긴다. 지어낸 생일: 2003년 11월 2일 양력, 태어난 시간 모름, 남성.",
+    "goal": "타로 세 장을 뽑아 풀이 보기, 우물가에 [시험] 글을 쓰고 내 글에 댓글 달기, 내 글을 신고해 보고 지우기. 중간에 앱을 홈 버튼으로 나갔다가 다시 돌아오기.",
+    "locale": "ko-KR",
+    "geo": [37.5563, 126.9236],
+    "device": {"name": "Pixel 5, Android 14, flaky network", "profile": "pixel_5", "android_api": 34, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+  },
+  {
+    "id": "myungsook",
+    "platform": "android",
+    "profile": "자영업자, 56세 여성. 노안이라 폰 글씨를 크게 해 두고, 작은 폰을 쓴다. 생일은 음력으로만 알고 태어난 시간은 모른다. 버튼 하나도 조심해서 누른다. 지어낸 생일: 1970년 음력 8월 15일, 태어난 시간 모름, 여성.",
+    "goal": "음력 생일로 사주를 넣고, 오늘의 운세·토정비결·신년운세를 끝까지 읽기. 글씨가 잘리거나 버튼이 가려지는지 보기. 꺼비도사에게 장사 고민 하나 묻기. 내 정보에서 약관과 개인정보 처리방침 열어 보기.",
+    "locale": "ko-KR",
+    "geo": [35.1796, 129.0756],
+    "device": {"name": "Small phone (Nexus 5), Android 14, 150% font", "profile": "Nexus 5", "android_api": 34, "font_scale": 1.5, "theme": "light"}
+  },
+  {
+    "id": "hayeon",
+    "platform": "ios",
+    "profile": "간호사, 32세 여성. 작은 아이폰에 글씨를 크게 하고 화면 움직임 줄이기를 켜 둔다. 개인정보에 예민해서 허락 화면은 끝까지 읽는다. 지어낸 생일: 1994년 6월 21일 양력, 밤 11시 10분, 여성.",
+    "goal": "첫 실행부터 사주 넣기, AI 허락 화면을 끝까지 읽고 허락, 꺼비도사에게 연애 고민 하나 묻기. 답이 어색하면 AI 글 신고를 한 번 해 보기. 부적 카드를 만들어 사진첩에 저장해 보기(권한을 물으면 허락).",
+    "locale": "ko-KR",
+    "geo": [37.5665, 126.978],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-medium", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "doyoon",
+    "platform": "ios",
+    "profile": "개발자, 38세 남성. 큰 아이폰, 다크 모드. 꼼꼼하고 일부러 이상한 값을 넣어 본다. 지어낸 생일: 1988년 1월 7일 양력, 새벽 2시, 남성.",
+    "goal": "사주 넣을 때 틀린 날짜(2월 30일, 미래 날짜)를 먼저 넣어 보고 바로잡기. AI 허락은 처음에 거절해 본 뒤 허락. 우물가에 아주 긴 글과 이모지가 섞인 [시험] 글 쓰기, 내 글 신고, 지우기. 타로 세 장. 내 정보 화면의 메뉴를 모두 열어 보기(바꾸기·지우기는 누르지 않음).",
+    "locale": "ko-KR",
+    "geo": [37.3948, 127.1112],
+    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "large", "theme": "dark"}
   }
 ]
